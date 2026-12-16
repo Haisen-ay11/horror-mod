@@ -34,7 +34,9 @@ jobs:
           path: build/libs/*.jar
 ```[cite: 20]
 
-### What It Does
-* **Triggers** on pushes to any branch, pull requests, or manual runs from the **Actions** tab (`workflow_dispatch`).
-* **Sets up JDK 21** (Temurin) with Gradle caching for Minecraft 1.21.11.
-* **Compiles the mod** using `./gradlew build` and uploads `build/libs/*.jar` as a downloadable artifact (`hollow-signal-1.21.11-jar`).[cite: 20]
+### Quick Checklist Before Committing
+* Make sure there are **no extra lines or characters** below `path: build/libs/*.jar`.
+* Keep **2 spaces per indentation level** (never use tabs in YAML).
+* Also note: in the earlier script, `gradlew` / `gradlew.bat` weren't generated in the ZIP yet, so if your repo doesn't have the Gradle wrapper files (`gradlew`, `gradlew.bat`, and `gradle/wrapper/gradle-wrapper.jar`), `./gradlew build` will fail until those wrapper files are added to the repository[cite: 20].
+
+Want me to generate a Gradle wrapper setup or check lines 30–40 of what you currently have in `build.yml`[cite: 22]?
