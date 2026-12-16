@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "hollowsignal",
+  "version": "${version}",
+  "name": "The Hollow Signal (Cinematic Horror)",
+  "description": "A cinematic psychological & analog horror mod for Minecraft 1.21.11 with custom procedural entity animations, multi-chapter storyline, director commands, camera shake, jumpscares, and atmospheric audio cues.",
+  "authors": [
+    "Cinematic Horror Studio"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/hollowsignal/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.cinema.hollowsignal.HollowSignalMod"
+    ],
+    "client": [
+      "com.cinema.hollowsignal.HollowSignalClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
